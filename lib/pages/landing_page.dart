@@ -58,7 +58,7 @@ class LandingPage extends StatelessWidget {
                   elevation: 5,
                 ),
                 onPressed: () {
-                  Navigator.pushNamed(context, "/home");
+                  Navigator.pushNamed(context, "/login");
                 },
                 child: const Text(
                   "MULAI",

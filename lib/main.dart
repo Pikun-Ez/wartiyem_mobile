@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'pages/landing_page.dart';
+import 'pages/login.dart';
 import 'pages/home_page.dart';
 import 'pages/menu_page.dart';
 import 'pages/pesanan_page.dart';
@@ -20,6 +21,7 @@ class MyApp extends StatelessWidget {
       initialRoute: '/',
       routes: {
         '/': (context) => const LandingPage(),
+        '/login': (context) => const LoginPage(),
         '/home': (context) => const HomePage(),
         '/menu': (context) => const MenuPage(),
         '/pesanan': (context) => const PesananPage(),
